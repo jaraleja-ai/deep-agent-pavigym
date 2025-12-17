@@ -1,0 +1,29 @@
+[project]
+name = "deep-agent-pavigym"
+version = "0.1.0"
+description = "Deep Agent demo para Pavigym - Automatización con análisis contextual"
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+    "openai>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ipython>=8.0.0",
+    "pytest>=7.0.0",
+]
+
+# Para más adelante (Iteración 5)
+langgraph = [
+    "langchain>=0.1.0",
+    "langgraph>=0.0.40",
+    "langchain-openai>=0.0.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

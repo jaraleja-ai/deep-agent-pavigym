@@ -1,0 +1,40 @@
+{
+  "orders": [
+    {
+      "order_id": "45821",
+      "client_id": "CLI_12345",
+      "client_name": "Deportes Municipal S.L.",
+      "client_type": "DIST",
+      "amount": 18500,
+      "advance_payment_percent": 15,
+      "required_advance_percent": 25,
+      "status": "pending",
+      "date": "2025-12-15",
+      "description": "Pedido de pavimento deportivo para instalación municipal"
+    },
+    {
+      "order_id": "45822",
+      "client_id": "CLI_67890",
+      "client_name": "Gimnasio FitPro",
+      "client_type": "CLI",
+      "amount": 8500,
+      "advance_payment_percent": 10,
+      "required_advance_percent": 25,
+      "status": "pending",
+      "date": "2025-12-16",
+      "description": "Renovación sala de fitness"
+    },
+    {
+      "order_id": "45823",
+      "client_id": "CLI_11111",
+      "client_name": "Polideportivo Norte",
+      "client_type": "KA",
+      "amount": 25000,
+      "advance_payment_percent": 20,
+      "required_advance_percent": 25,
+      "status": "pending",
+      "date": "2025-12-17",
+      "description": "Instalación completa pista polideportiva"
+    }
+  ]
+}
